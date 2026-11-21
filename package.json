@@ -21,7 +21,7 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
+    "start": "NODE_OPTIONS=\"--require ./scripts/wds5-compat.js${NODE_OPTIONS:+ $NODE_OPTIONS}\" react-scripts start",
     "build": "react-scripts build",
     "predeploy": "yarn build",
     "deploy": "gh-pages -d build",
@@ -119,6 +119,8 @@
     "underscore": "1.13.8",
     "uuid": "11.1.1",
     "webpack": "5.104.1",
+    "webpack-dev-middleware": "7.4.6",
+    "webpack-dev-server": "5.2.6",
     "websocket-driver": "0.7.5",
     "**/jsdom/ws": "7.5.13",
     "**/webpack-dev-server/ws": "8.22.2",
